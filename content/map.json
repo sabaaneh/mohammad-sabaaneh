@@ -129,8 +129,18 @@
                 "2023 · Painting shown at the UN for the 75th anniversary of the Nakba",
                 "Lectures: Columbia, New School, SVA",
                 "2017 · NY Comics & Picture-story Symposium",
-                "2026 · Brooklyn Book Festival",
+                "2026 · Brooklyn Book Festival (virtual)",
                 "White and Black, Power Born of Dreams, Welcome to Hell published"
+            ]
+        },
+        {
+            "place": "Louisville",
+            "at": [
+                -85.76,
+                38.25
+            ],
+            "items": [
+                "2026 · Louisville Book Festival (virtual)"
             ]
         }
     ],
@@ -195,7 +205,9 @@
             ],
             "items": [
                 "2018 · Palestine in Black and White (Saqi Books)",
-                "2022 · Palestine Book Award"
+                "2022 · Palestine Book Award",
+                "2019 · MEMO conference “The Palestine Question in Europe”",
+                "2020 · Workshop, The Mosaic Rooms"
             ]
         },
         {
@@ -356,7 +368,8 @@
             ],
             "items": [
                 "Lecture, University of Exeter",
-                "2023 · Transnational Solidarity Conference"
+                "2023 · Transnational Solidarity Conference",
+                "2019 · Lecture “Art under Occupation”, University of Exeter"
             ]
         }
     ],
@@ -431,6 +444,26 @@
             "items": [
                 "Exhibition"
             ]
+        },
+        {
+            "place": "Montpellier",
+            "at": [
+                3.88,
+                43.61
+            ],
+            "items": [
+                "2020 · Book festival and cartoon exhibition"
+            ]
+        },
+        {
+            "place": "Rodez",
+            "at": [
+                2.57,
+                44.35
+            ],
+            "items": [
+                "2023 · “Palestine in the Camp” festival"
+            ]
         }
     ],
     "Spain": [
@@ -461,7 +494,8 @@
                 37.99
             ],
             "items": [
-                "2025 · Palestinian Comics Exhibition tour"
+                "2025 · Palestinian Comics Exhibition tour",
+                "2025 · International conference, University of Murcia"
             ]
         },
         {
@@ -503,7 +537,7 @@
                 43.84
             ],
             "items": [
-                "2026 · Lucca Comics & Games: presentation of Falasteen (RR editrice)"
+                "2026 · Lucca Comics & Games: presentation of Falasteen (RR editrice), Italy tour and “Falastin Hurra” exhibition"
             ]
         },
         {
@@ -574,6 +608,16 @@
             ],
             "items": [
                 "2024 · 30 Seconds from Gaza book tour"
+            ]
+        },
+        {
+            "place": "Turin",
+            "at": [
+                7.69,
+                45.07
+            ],
+            "items": [
+                "2026 · Workshop, Scuola Internazionale di Comics"
             ]
         }
     ],
@@ -809,7 +853,10 @@
                 33.9
             ],
             "items": [
-                "2008 · Dahiyeh exhibition after the Lebanon war"
+                "2008 · Dahiyeh exhibition after the Lebanon war",
+                "2024 · Exhibition and launch of “Palestine: Drawing, Documenting, Defying”, Sawaf Center, AUB",
+                "2024 · Mahmoud Kahil Award, 10th edition, graphic novel category",
+                "2026 · Mahmoud Kahil Award, 12th edition"
             ]
         }
     ],
@@ -927,7 +974,8 @@
             ],
             "items": [
                 "Hometown",
-                "Arab American University"
+                "Arab American University",
+                "2018 · Cartoon workshop in Faqqu'a (Tamer Institute for Community Education)"
             ]
         },
         {
@@ -949,7 +997,8 @@
             "items": [
                 "Lives and works in Ramallah",
                 "2023 · First collective exhibition of Palestinian comics",
-                "Curated: Mahmoud Darwish Museum (2014), From the World to Jerusalem (2018), Shireen Abu Akleh tribute (2022)"
+                "Curated: Mahmoud Darwish Museum (2014), From the World to Jerusalem (2018), Shireen Abu Akleh tribute (2022)",
+                "2022 · Comics-writing workshop, Abdel Mohsen Al-Qattan Foundation"
             ]
         },
         {
@@ -990,6 +1039,28 @@
             ],
             "items": [
                 "Exhibition"
+            ]
+        },
+        {
+            "place": "Birzeit",
+            "at": [
+                35.19,
+                31.96
+            ],
+            "items": [
+                "2023 · Lecture “Visual art as a carrier of the story”, Birzeit University"
+            ]
+        }
+    ],
+    "Bangladesh": [
+        {
+            "place": "Bangladesh",
+            "at": [
+                90.4,
+                23.7
+            ],
+            "items": [
+                "2023 · “Cartoon for Gaza” solidarity exhibition"
             ]
         }
     ]
