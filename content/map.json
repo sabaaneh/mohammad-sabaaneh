@@ -497,6 +497,16 @@
     ],
     "Italy": [
         {
+            "place": "Lucca",
+            "at": [
+                10.5,
+                43.84
+            ],
+            "items": [
+                "2026 · Lucca Comics & Games: presentation of Falasteen (RR editrice)"
+            ]
+        },
+        {
             "place": "Rome",
             "at": [
                 12.5,
