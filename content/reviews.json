@@ -1,4 +1,33 @@
 {
+    "Falasteen": [
+        {
+            "source": "Lo Spazio Bianco",
+            "author": "Giovanni Dacò, Giuseppe Lamola, Paolo Ferrara, Emilio Cirri",
+            "year": "2026",
+            "url": "https://www.lospaziobianco.it/francesca-albanese-a-lo-spazio-audace-di-lucca-comics-2026/",
+            "image": "./public/assets/Books/Falasteen/Falasteen front cover.webp",
+            "lang": "it",
+            "quote": "il fumetto è un mezzo fantastico per raccontare tanto in poche pagine."
+        },
+        {
+            "source": "Al-Quds Al-Arabi",
+            "author": "أنس محمود",
+            "year": "2026",
+            "url": "https://www.alquds.co.uk/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%83%D8%AA%D8%A7%D8%A8-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86-%D9%84%D9%84%D9%82%D8%B5%D8%B5-%D8%A7%D9%84%D9%85%D8%B5%D9%88%D8%B1%D8%A9-%D8%A8%D9%85%D8%A8%D8%A7/",
+            "image": "./public/assets/Books/Falasteen/Falasteen front cover.webp",
+            "lang": "ar",
+            "quote": "نحن نواجه البروباغاندا الإسرائيلية الممولة من قنوات عالمية ودور نشر ومواقع تواصل اجتماعي"
+        },
+        {
+            "source": "Domani",
+            "author": "Damiano D'Agostino",
+            "year": "2026",
+            "url": "https://www.editorialedomani.it/idee/cultura/il-vignettista-sabaaneh-disegnare-e-cio-che-posso-fare-per-la-palestina-ookv2jt5",
+            "image": "./public/assets/Books/Falasteen/Falasteen front cover.webp",
+            "lang": "it",
+            "quote": "una raccolta ideata dalla relatrice speciale delle Nazioni unite Francesca Albanese ed edita da Round Robin."
+        }
+    ],
     "Palestine White and Black": [
         {
             "source": "Truthdig",
