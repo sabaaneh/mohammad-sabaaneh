@@ -67,6 +67,7 @@ const FOOTER = `
 
 // Folder name -> [title, subtitle, English cover file]
 const BOOKS = {
+    'Falasteen': ['Falasteen', 'Sumud: storia di un popolo', 'Falasteen front cover.webp'],
     'Welcome to hell': ['Welcome to Hell', 'From the West Bank to Gaza', 'Welcome to Hell front cover.webp'],
     '30 second from Gaza': ['30 Seconds from Gaza', 'Diary of Genocide', '30 Seconds from Gaza front cover.webp'],
     'Power Born of Dream': ['Power Born of Dreams', 'My Story is Palestine', 'Power Born of Dreams Galley-1.webp'],

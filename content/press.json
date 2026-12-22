@@ -1,6 +1,15 @@
 {
     "News": [
         {
+            "source": "Domani",
+            "author": "",
+            "year": "2026",
+            "url": "https://www.editorialedomani.it/idee/cultura/il-vignettista-sabaaneh-disegnare-e-cio-che-posso-fare-per-la-palestina-ookv2jt5",
+            "image": "./public/assets/Books/Falasteen/Falasteen front cover.webp",
+            "lang": "it",
+            "quote": "Il vignettista Sabaaneh: disegnare è ciò che posso fare per la Palestina"
+        },
+        {
             "source": "The Comics Beat",
             "author": "Ricardo Serrano Denis",
             "year": "2026",

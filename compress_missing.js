@@ -55,7 +55,7 @@ async function main() {
     await processDir(path.join(ROOT, 'Art'), path.join(OUT, 'Art'));
 
     // 3. Book pages
-    const books = ['30 second from Gaza', 'Palestine White and Black', 'Power Born of Dream ', 'Welcome to hell'];
+    const books = ['Falasteen', '30 second from Gaza', 'Palestine White and Black', 'Power Born of Dream ', 'Welcome to hell'];
     for (const book of books) {
         // Book covers/root images
         await processDir(path.join(ROOT, 'Books', book), path.join(OUT, 'Books', book.trim()));
